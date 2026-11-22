@@ -1,0 +1,8 @@
+# Simulation-generated files
+*.vcd
+*.vvp
+sim.out
+
+# Python-generated files
+__pycache__/
+*.pyc
